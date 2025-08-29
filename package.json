@@ -1,6 +1,6 @@
 {
   "name": "zerocoin-tapapp",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -12,7 +12,8 @@
     "next": "14.2.16",
     "react": "^18",
     "react-dom": "^18",
-    "sharp": "^0.33.5"
+    "sharp": "^0.33.5",
+    "standard-version": "^9.5.0"
   },
   "devDependencies": {
     "@cloudflare/next-on-pages": "^1.13.15",

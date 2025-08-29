@@ -1,7 +1,7 @@
 # Paws Telegram Mini App Clone
 
 <div align="center">
-  <img src="https://nikandr.com/og-image.jpg" alt="Nikandr - Premium Telegram Development Resources" width="600"/>
+  
   
   🚀 **Looking to master Telegram Mini App development?**  
   Visit [nikandr.com](https://nikandr.com) for the best premium content and courses for Telegram developers.

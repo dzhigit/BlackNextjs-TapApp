@@ -1,6 +1,6 @@
 {
-  "name": "28-paws-clone",
-  "version": "0.1.0",
+  "name": "zerocoin-tapapp",
+  "version": "0.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
